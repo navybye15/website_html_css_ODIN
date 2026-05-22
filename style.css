@@ -69,15 +69,24 @@ a {
     font-weight: 500;
 }
 
+
 .item img{
     border: solid  rgba(74, 159, 250, 0.841);
     border-radius: 15px;
+    width: 200px;
+    height: 200px;
 }
 
 .item p{
     text-align: center;
+    max-width: 200px;
 }
 
+.about-container{
+    display: flex;
+    gap: 52px;
+    justify-content: center;
+}
 #beliefs{
     background-color: rgb(201, 201, 201);
  padding-top: 80px;
@@ -95,4 +104,29 @@ a {
 
 .Author {
     text-align: end;
+}
+
+#about_us{
+    display: flex ;
+    flex-direction: column;
+}
+#join .container{
+  margin-top: 60px;
+  margin-bottom: 60px;
+  margin-left: 120px;
+  margin-right: 120px;
+    background-color: rgb(50, 135, 255);
+    padding: 5px;
+    border-radius: 15px;
+}
+
+.container .call {
+    align-items: center;
+}
+
+.footer{
+    background-color: rgb(23, 38, 80);
+    color: white;
+    text-align: center;
+padding: 20px;
 }
